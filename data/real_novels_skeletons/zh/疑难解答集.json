@@ -1,0 +1,62 @@
+{
+  "title": "疑难解答集",
+  "author": "未知",
+  "language": "zh",
+  "genre": "游戏",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "读者提出游戏相关问题"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "作者逐一解答"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "问题解决后的新疑问"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "公告中断更新"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "读者期待后续内容"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "作者承诺减少设定说明"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "游戏设定问答集，解答玩家关于职业赛奖品、游戏机制及公告等疑问，内容以FAQ形式呈现。",
+  "chapter_count": 8
+}
