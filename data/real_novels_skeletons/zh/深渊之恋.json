@@ -1,0 +1,62 @@
+{
+  "title": "深渊之恋",
+  "author": "沐言",
+  "language": "zh",
+  "genre": "都市/爱情",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "主角与富家子弟相遇产生好感"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "因误会分手"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "双方成长"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "误会加深"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "决定复合"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "克服困难重归于好"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "2008年，都市言情小说，讲述一位平凡女孩与富家子弟因误会而产生的爱情故事。",
+  "chapter_count": 0
+}
