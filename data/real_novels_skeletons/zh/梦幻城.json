@@ -1,0 +1,62 @@
+{
+  "title": "梦幻城",
+  "author": "佚名",
+  "language": "zh",
+  "genre": "都市",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "天痕遭遇一连串倒霉事。"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "遇到神秘女子邀请。"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "决定进入梦幻城。"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "感到危机临近。"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "在梦幻城中面临抉择。"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "成功摆脱困境。"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "天痕遭遇一连串倒霉事，被神秘女子邀请进入梦幻城，面临未知与诱惑。",
+  "chapter_count": 10
+}

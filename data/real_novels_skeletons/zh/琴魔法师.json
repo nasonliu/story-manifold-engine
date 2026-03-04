@@ -1,0 +1,62 @@
+{
+  "title": "琴魔法师",
+  "author": "未知",
+  "language": "zh",
+  "genre": "玄幻",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "老魔法师出现并要求见会长。"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "皮尔洛认出老魔法师身份。"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "老魔法师展示魔法能力。"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "老魔法师的危机请求。"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "解决危机。"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "故事结局。"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "老魔法师皮尔洛从法蓝而来，要求见临时会长，引发后续冒险。",
+  "chapter_count": 10
+}

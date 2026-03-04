@@ -1,0 +1,62 @@
+{
+  "title": "冒牌大英雄",
+  "author": "七十二编",
+  "language": "zh",
+  "genre": "古武机甲",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "机甲维修兵幸存战场"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "搭上撤退战舰"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "到达新基地"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "面对联邦覆灭"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "与帝国军对抗"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "成长为强者"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "机甲维修兵在战场上求生，幸存并加入联邦残部，开启艰难求存之旅。",
+  "chapter_count": 10
+}

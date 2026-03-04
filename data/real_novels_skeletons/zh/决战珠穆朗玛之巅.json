@@ -1,0 +1,56 @@
+{
+  "title": "决战珠穆朗玛之巅",
+  "author": "飞库网作者",
+  "language": "zh",
+  "genre": "都市",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "决定珠峰决战；"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "遭遇神秘对手；"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "战斗中途转折；"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "生命垂危危机；"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "最终实力对决；"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "胜负尘埃落定"
+      }
+    ],
+    "turning_points": [],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.8,
+      0.6,
+      0.4
+    ]
+  },
+  "summary": "主角团队攀登珠峰准备决战，途中讨论地形与小说典故，红衣首领沙哑低沉，队伍中暗藏武功高手。",
+  "chapter_count": 1
+}

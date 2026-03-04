@@ -1,0 +1,62 @@
+{
+  "title": "网游之天地",
+  "author": "隐为者",
+  "language": "zh",
+  "genre": "科幻/游戏",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "主角进入游戏开启冒险；"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "遭遇主线BOSS被迫升级；"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "获得终极技能突破瓶颈；"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "揭露游戏背后的阴谋；"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "与幕后黑手展开决战；"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "主角觉醒平衡虚拟与现实"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "玩家在虚拟与现实间挣扎，探索生存与自我认知的边界。",
+  "chapter_count": 0
+}
