@@ -1,0 +1,62 @@
+{
+  "title": "高考学生离奇缺考",
+  "author": "",
+  "language": "zh",
+  "genre": "都市",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "高考当天被绑架"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "第一次意外缺考"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "第二次意外缺考"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "第三次意外缺考"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "发现报纸关注"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "决定继续努力"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "三次高考均因意外缺席，倒霉学生杨华的霉运生活与媒体关注。",
+  "chapter_count": 0
+}

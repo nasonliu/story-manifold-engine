@@ -1,0 +1,56 @@
+{
+  "title": "毛格街血案",
+  "author": "",
+  "language": "zh",
+  "genre": "悬疑",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "血案发生，侦探接手；"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "发现关键线索；"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "接近真相；"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "嫌疑人反击；"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "对决；"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "破案结案"
+      }
+    ],
+    "turning_points": [],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "侦探通过分析能力解开毛格街血案谜团，展现推理智慧与破案过程。",
+  "chapter_count": 1
+}

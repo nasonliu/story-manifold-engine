@@ -1,0 +1,62 @@
+{
+  "title": "浪子江湖",
+  "author": "佚名",
+  "language": "zh",
+  "genre": "都市/仙侠",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "看到美女洗澡。"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "发现对方身份。"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "意识到危险。"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "被追杀。"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "对决。"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "逃脱。"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "浪子黄羽翔因意外撞见绝世美女洗澡，引发江湖纷争，面临杀身之祸。",
+  "chapter_count": 5
+}

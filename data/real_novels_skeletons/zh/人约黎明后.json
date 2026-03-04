@@ -1,0 +1,56 @@
+{
+  "title": "人约黎明后",
+  "author": "一个梦想家",
+  "language": "zh",
+  "genre": "都市",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "主角在威尼斯获得神秘药物能力"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "发现药物副作用引发身份危机"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "适应双重身份的中点"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "敌对势力追杀"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "最终对决"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "恢复平静生活"
+      }
+    ],
+    "turning_points": [],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "主角在威尼斯遭遇神秘人，获得特殊能力后卷入超自然事件，经历重重危机最终化解。",
+  "chapter_count": 4
+}

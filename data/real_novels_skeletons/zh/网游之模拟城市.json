@@ -2,40 +2,9 @@
   "title": "网游之模拟城市",
   "author": "笨太子",
   "language": "zh",
-  "genre": "科幻",
+  "genre": "都市",
   "structure": {
-    "beats": [
-      {
-        "id": 1,
-        "name": "beat_1",
-        "desc": "主角进入游戏，开始建设绿柳村。"
-      },
-      {
-        "id": 2,
-        "name": "beat_2",
-        "desc": "村落升级，获得新功能。"
-      },
-      {
-        "id": 3,
-        "name": "beat_3",
-        "desc": "村落达到三级，获得称号。"
-      },
-      {
-        "id": 4,
-        "name": "beat_4",
-        "desc": "外部势力威胁出现。"
-      },
-      {
-        "id": 5,
-        "name": "beat_5",
-        "desc": "最终决战。"
-      },
-      {
-        "id": 6,
-        "name": "beat_6",
-        "desc": "主角成功防御，继续发展。"
-      }
-    ],
+    "beats": [],
     "turning_points": [
       0.1,
       0.3,
@@ -57,6 +26,6 @@
       0.3
     ]
   },
-  "summary": "主角在模拟城市网游中经营领地，与历史人物互动，弥补现实遗憾，发展势力。",
-  "chapter_count": 0
+  "summary": "主角经营虚拟领地，发展城市，与历史人物互动，弥补现实遗憾。",
+  "chapter_count": 30
 }

@@ -1,0 +1,31 @@
+{
+  "title": "死囚牢",
+  "author": "那些年一起追过的小说",
+  "language": "zh",
+  "genre": "历史",
+  "structure": {
+    "beats": [],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.8,
+      0.6,
+      0.4
+    ]
+  },
+  "summary": "死囚面对死刑的恐惧与审判场景，内心对周围环境的扭曲想象。",
+  "chapter_count": 10
+}

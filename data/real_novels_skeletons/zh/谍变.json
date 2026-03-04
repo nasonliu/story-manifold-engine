@@ -1,0 +1,62 @@
+{
+  "title": "谍变",
+  "author": "金串",
+  "language": "zh",
+  "genre": "悬疑",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "特工名单被盗，贝尔调查；"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "发现间谍手法类似MI6；"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "怀疑病毒可能性五成；"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "各国间谍陆续抵达巴黎；"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "贝尔准备行动对抗；"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "成功取回物品或解决危机"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "法国特工失窃名单，贝尔队长怀疑对手是CIA的病毒，准备应对盟国间谍威胁。",
+  "chapter_count": 10
+}
