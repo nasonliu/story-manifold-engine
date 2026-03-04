@@ -1,0 +1,62 @@
+{
+  "title": "死亡阴影",
+  "author": "",
+  "language": "zh",
+  "genre": "悬疑",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "搬入阴森木屋。"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "午夜梦境初现。"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "回忆湖中尸体传说。"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "梦境危机升级。"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "醒来面对未知。"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "决定调查真相。"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "小伦搬入阴森木屋后，在午夜梦境中遭遇诡异事件，回忆起湖中尸体传说，陷入未知危机。",
+  "chapter_count": 1
+}

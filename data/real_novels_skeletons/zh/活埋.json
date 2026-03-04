@@ -1,0 +1,56 @@
+{
+  "title": "活埋",
+  "author": "未知",
+  "language": "zh",
+  "genre": "悬疑/恐怖",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "主角被意外活埋。"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "发现其他受害者尸体。"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "意识到人性黑暗。"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "陷入绝望无路可逃。"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "与前来挖掘的众人对抗。"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "最终逃脱或接受命运。"
+      }
+    ],
+    "turning_points": [],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "主角被活埋后发现人性黑暗面，揭露社会残酷真相的故事。",
+  "chapter_count": 0
+}

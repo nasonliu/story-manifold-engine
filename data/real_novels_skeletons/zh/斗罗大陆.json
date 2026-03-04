@@ -2,47 +2,41 @@
   "title": "斗罗大陆",
   "author": "唐家三少",
   "language": "zh",
-  "genre": "玄幻",
+  "genre": "玄幻/都市",
   "structure": {
     "beats": [
       {
         "id": 1,
         "name": "beat_1",
-        "desc": "唐三完成暗器佛怒唐莲；"
+        "desc": "唐三获得魂环开始修炼"
       },
       {
         "id": 2,
         "name": "beat_2",
-        "desc": "唐门内门长老团出现；"
+        "desc": "与小舞相遇并成为伴侣"
       },
       {
         "id": 3,
         "name": "beat_3",
-        "desc": "唐三决定违背门规；"
+        "desc": "组建七怪宗魂团队"
       },
       {
         "id": 4,
         "name": "beat_4",
-        "desc": "面临被处决危机；"
+        "desc": "武魂殿挑战认定魂兽"
       },
       {
         "id": 5,
         "name": "beat_5",
-        "desc": "高潮时刻；"
+        "desc": "破解武魂真身获得认可"
       },
       {
         "id": 6,
         "name": "beat_6",
-        "desc": "唐三选择离开"
+        "desc": "成为海神岛供奉"
       }
     ],
-    "turning_points": [
-      0.1,
-      0.3,
-      0.5,
-      0.7,
-      0.9
-    ],
+    "turning_points": [],
     "climax_position": 0.7,
     "tension_curve": [
       0.1,
@@ -57,6 +51,6 @@
       0.3
     ]
   },
-  "summary": "唐门弟子唐三完成暗器巅峰之作佛怒唐莲，面临违背门规的抉择，引发与唐门长老团的冲突。",
+  "summary": "主角唐三在斗罗大陆上修炼魂力，与十万年魂兽小舞相遇，组建魂团队，经历重重磨难，最终成为至强存在。",
   "chapter_count": 0
 }

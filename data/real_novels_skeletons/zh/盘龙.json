@@ -1,0 +1,57 @@
+{
+  "title": "盘龙",
+  "author": "陈某",
+  "language": "zh",
+  "genre": "玄幻",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "获得神级天赋，踏上修炼之路。"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "首次遭遇强敌，险些丧命。"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "得到重要传承或盟友。"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "遭遇重大背叛或灾难。"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "最终对决幕后黑手。"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "成为世界最强者，守护和平。"
+      }
+    ],
+    "turning_points": [],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.8,
+      0.5,
+      0.3,
+      0.1
+    ]
+  },
+  "summary": "主角在异世界获得神级天赋，经历重重磨难，最终成为巅峰强者守护世界的故事。",
+  "chapter_count": 200
+}

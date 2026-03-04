@@ -1,0 +1,62 @@
+{
+  "title": "蔡骏午夜小说馆",
+  "author": "蔡骏",
+  "language": "zh",
+  "genre": "都市/悬疑",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "品牌创立与成功"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "作品影响力扩大"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "衍生作品开发"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "伪书问题出现"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "作品核心场景描写"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "品牌未来发展计划"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "蔡骏悬疑小说品牌发展史，结合超自然元素，讲述商业成功与创作理念。",
+  "chapter_count": 3
+}

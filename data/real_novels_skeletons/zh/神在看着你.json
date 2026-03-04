@@ -1,0 +1,62 @@
+{
+  "title": "神在看着你",
+  "author": "马原",
+  "language": "zh",
+  "genre": "恐怖/悬疑/超自然",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "发现白骨引发超自然事件"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "遭遇幽灵"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "揭开自身与死亡的联系"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "面临终极恐惧"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "与幽灵对抗"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "获得启示"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "主角马达在地下发现白骨并遭遇幽灵，被迫面对超自然力量，揭开自身与死亡的联系。",
+  "chapter_count": 0
+}
