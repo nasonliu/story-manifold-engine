@@ -1,0 +1,62 @@
+{
+  "title": "仙剑奇侠五：疑难解答",
+  "author": "萧逸",
+  "language": "zh",
+  "genre": "都市/游戏",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "接到第一个游戏任务"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "发现游戏漏洞"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "获得特殊能力"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "遭遇系统危机"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "最终对决游戏机制"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "解锁隐藏成就"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "玩家在游戏中遇到各种问题，通过解答获得成长，探索游戏世界奥秘。",
+  "chapter_count": 7
+}

@@ -1,0 +1,62 @@
+{
+  "title": "仙途逆鳞",
+  "author": "匿名",
+  "language": "zh",
+  "genre": "仙侠",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "少年遭背叛坠入魔渊"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "魔尊势力初具规模"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "获得至宝魔魂珠"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "挚爱被囚"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "决战仙界"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "以魔证道"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "少年遭背叛后坠入魔道，为夺回仙骨踏上复仇之路，最终在爱与恨的挣扎中领悟大道真谛。",
+  "chapter_count": 12
+}
