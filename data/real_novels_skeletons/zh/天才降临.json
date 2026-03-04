@@ -1,0 +1,62 @@
+{
+  "title": "天才降临",
+  "author": "佚名",
+  "language": "zh",
+  "genre": "科幻",
+  "structure": {
+    "beats": [
+      {
+        "id": 1,
+        "name": "beat_1",
+        "desc": "获得死灵传承"
+      },
+      {
+        "id": 2,
+        "name": "beat_2",
+        "desc": "开始运用灵魂力量"
+      },
+      {
+        "id": 3,
+        "name": "beat_3",
+        "desc": "掌握基本能力"
+      },
+      {
+        "id": 4,
+        "name": "beat_4",
+        "desc": "面临未知挑战"
+      },
+      {
+        "id": 5,
+        "name": "beat_5",
+        "desc": "最终对决"
+      },
+      {
+        "id": 6,
+        "name": "beat_6",
+        "desc": "成功掌控力量"
+      }
+    ],
+    "turning_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "climax_position": 0.7,
+    "tension_curve": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0,
+      0.7,
+      0.5,
+      0.3
+    ]
+  },
+  "summary": "少年方鸣巍意外获得死灵传承，逐步变强，成为掌控灵魂的超级天才。",
+  "chapter_count": 5
+}
